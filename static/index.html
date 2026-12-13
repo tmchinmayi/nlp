@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BhashaSetu – Search across Indian languages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Noto+Sans:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #10222B;
+    --ink-soft: #4B6068;
+    --paper: #F5F7F6;
+    --card: #FFFFFF;
+    --mist: #DCE8E6;
+    --river: #0E6B73;
+    --river-dark: #0A4F55;
+    --marigold: #F0A202;
+    --danger: #B3261E;
+    --line: #CBD9D6;
+    --body: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Kannada", "Noto Sans Telugu", "Noto Sans Tamil", system-ui, sans-serif;
+    --display: "Bricolage Grotesque", "Noto Sans", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #E8F0EE; --ink-soft: #9DB3B0; --paper: #0C1A1F; --card: #12262C;
+      --mist: #1B3840; --river: #4CC3CC; --river-dark: #7FD8DE; --line: #29464E; --danger: #FF8A80;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); line-height: 1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  header { padding: 22px 0 0; display: flex; align-items: center; gap: 10px; }
+  header svg { width: 34px; height: 22px; flex: none; }
+  header b { font-family: var(--display); font-size: 1.15rem; letter-spacing: .01em; }
+  header span { color: var(--ink-soft); font-size: .9rem; margin-left: auto; }
+
+  .hero { padding: 56px 0 28px; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2rem, 5.6vw, 3.4rem); line-height: 1.08; margin: 0 0 14px; letter-spacing: -.02em; max-width: 14em; }
+  .sub { color: var(--ink-soft); max-width: 36em; margin: 0 0 28px; font-size: 1.05rem; }
+
+  .searchbox { display: flex; gap: 8px; background: var(--card); border: 2px solid var(--ink); border-radius: 14px; padding: 6px; }
+  .searchbox:focus-within { border-color: var(--river); box-shadow: 0 0 0 4px color-mix(in srgb, var(--river) 22%, transparent); }
+  .searchbox input { flex: 1; border: 0; outline: 0; background: transparent; font: inherit; font-size: 1.1rem; padding: 10px 12px; color: var(--ink); min-width: 0; }
+  button { font: inherit; cursor: pointer; }
+  .go { background: var(--ink); color: var(--paper); border: 0; border-radius: 9px; padding: 0 22px; font-weight: 600; }
+  .go:hover { background: var(--river); color: #fff; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; }
+
+  .detected { min-height: 1.6em; margin: 10px 4px 0; font-size: .9rem; color: var(--ink-soft); }
+  .detected b { color: var(--river-dark); }
+
+  .try { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .try small { color: var(--ink-soft); margin-right: 2px; }
+  .ex { background: transparent; border: 1px dashed var(--ink-soft); border-radius: 999px; padding: 4px 14px; color: var(--ink); font-size: .92rem; }
+  .ex:hover { border-style: solid; border-color: var(--river); color: var(--river-dark); }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 20px 32px; margin: 30px 0 8px; padding-top: 22px; border-top: 1px solid var(--line); }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend { font-size: .85rem; color: var(--ink-soft); padding: 0; margin-bottom: 8px; font-weight: 500; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { position: relative; }
+  .chip input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+  .chip span { display: inline-block; padding: 4px 13px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font-size: .92rem; }
+  .chip input:checked + span { background: var(--river); border-color: var(--river); color: #fff; }
+  .chip input:focus-visible + span { outline: 3px solid var(--marigold); outline-offset: 2px; }
+
+  .meta { margin: 18px 0 12px; color: var(--ink-soft); font-size: .92rem; min-height: 1.5em; }
+  #results { display: grid; gap: 14px; padding-bottom: 70px; }
+
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px 16px; border-left: 6px solid var(--river); }
+  .card.top { border-left-color: var(--marigold); }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 8px; }
+  .lang { font-weight: 600; font-size: .85rem; background: var(--mist); color: var(--river-dark); padding: 1px 10px; border-radius: 6px; }
+  .cat { font-size: .85rem; color: var(--ink-soft); }
+  .score { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: .85rem; color: var(--ink-soft); }
+  .bar { width: 84px; height: 6px; background: var(--mist); border-radius: 3px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--river); }
+  .card h3 { margin: 0 0 6px; font-size: 1.15rem; line-height: 1.35; }
+  .card p { margin: 0; max-width: 68ch; }
+  .tr { display: none !important; }
+  .tr small { color: var(--ink-soft); margin-right: 4px; }
+  .tr button { background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 1px 10px; color: var(--ink); font-size: .85rem; }
+  .tr button:hover { border-color: var(--river); color: var(--river-dark); }
+  .translated { margin-top: 10px; padding: 10px 14px; background: var(--mist); border-radius: 8px; width: 100%; }
+  .translated small { display: block; color: var(--ink-soft); margin-bottom: 2px; }
+  .state { text-align: left; padding: 22px; border: 1px dashed var(--line); border-radius: 12px; color: var(--ink-soft); }
+  .state.error { color: var(--danger); border-color: var(--danger); }
+  @media (max-width: 560px) { .score { margin-left: 0; } .go { padding: 0 14px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg viewBox="0 0 34 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+      <path d="M2 18 Q17 -4 32 18"/><path d="M2 20h30" stroke="#F0A202"/>
+    </svg>
+    <b>BhashaSetu</b>
+    <span id="docCount"></span>
+  </header>
+
+  <section class="hero">
+    <h1>Ask in one language. Find answers in all of them.</h1>
+    <p class="sub">Search government schemes, farming, education and health information in Kannada, Hindi, Telugu, Tamil and English. Your query is matched by meaning, so you never translate it first.</p>
+
+    <div class="searchbox" role="search">
+      <input id="q" type="search" placeholder="Type your question in any language" aria-label="Search query" autocomplete="off" autofocus>
+      <button class="go" id="go">Search</button>
+    </div>
+    <div class="detected" id="detected" aria-live="polite"></div>
+
+    <div class="try" id="examples"><small>Try:</small></div>
+
+    <div class="filters">
+      <fieldset><legend>Show results in</legend><div class="chips" id="langChips"></div></fieldset>
+      <fieldset><legend>Topic</legend><div class="chips" id="catChips"></div></fieldset>
+    </div>
+  </section>
+
+  <div class="meta" id="meta" aria-live="polite"></div>
+  <div id="results"></div>
+</div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const EXAMPLES = [
+  "ಬೆಳೆ ವಿಮೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ?",
+  "किसानों को सालाना आर्थिक मदद कैसे मिलती है?",
+  "ఉచిత చికిత్స ఎక్కడ దొరుకుతుంది?",
+  "மாணவர்களுக்கு உதவித்தொகை எப்படிப் பெறுவது?",
+  "How can I open a zero balance bank account?"
+];
+let LANGS = [], CATS = [];
+
+function esc(s) { const d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+function checked(name) { return [...document.querySelectorAll(`input[name=${name}]:checked`)].map(i => i.value); }
+
+async function init() {
+  EXAMPLES.forEach(t => {
+    const b = document.createElement("button");
+    b.className = "ex"; b.textContent = t;
+    b.onclick = () => { $("#q").value = t; search(); };
+    $("#examples").appendChild(b);
+  });
+  try {
+    LANGS = await (await fetch("/api/languages")).json();
+    const st = await (await fetch("/api/stats")).json();
+    CATS = Object.keys(st.categories);
+    $("#docCount").textContent = `${st.documents} documents indexed`;
+    $("#langChips").innerHTML = LANGS.map(l =>
+      `<label class="chip"><input type="checkbox" name="lang" value="${l.code}"><span>${l.native}</span></label>`).join("");
+    $("#catChips").innerHTML = CATS.map(c =>
+      `<label class="chip"><input type="checkbox" name="cat" value="${esc(c)}"><span>${esc(c)}</span></label>`).join("");
+    document.querySelectorAll(".chip input").forEach(i => i.addEventListener("change", () => $("#q").value.trim() && search()));
+  } catch (e) {
+    $("#results").innerHTML = `<div class="state error">Cannot reach the BhashaSetu server. Start it with <code>uvicorn app.main:app</code> and reload this page.</div>`;
+  }
+}
+
+async function search() {
+  const q = $("#q").value.trim();
+  if (!q) { $("#q").focus(); return; }
+  const params = new URLSearchParams({ q, top_k: 6 });
+  const langs = checked("lang"), cats = checked("cat");
+  if (langs.length) params.set("lang", langs.join(","));
+  if (cats.length) params.set("category", cats.join(","));
+  $("#meta").textContent = "Searching…";
+  try {
+    const r = await fetch("/api/search?" + params);
+    if (!r.ok) throw new Error((await r.json()).detail || r.statusText);
+    render(await r.json());
+  } catch (e) {
+    $("#meta").textContent = "";
+    $("#results").innerHTML = `<div class="state error">Search failed: ${esc(e.message)}. Check that the server is running, then try again.</div>`;
+  }
+}
+
+function render(data) {
+  const ql = LANGS.find(l => l.code === data.query_language);
+  $("#detected").innerHTML = ql ? `Query language detected: <b>${ql.native}</b>` : "";
+  if (!data.results.length) {
+    $("#meta").textContent = "";
+    $("#results").innerHTML = `<div class="state">No documents match these filters. Clear a language or topic filter to widen the search.</div>`;
+    return;
+  }
+  $("#meta").textContent = `${data.results.length} results, ranked by semantic similarity`;
+  $("#results").innerHTML = data.results.map((r, i) => {
+    const L = LANGS.find(l => l.code === r.language);
+    const pct = Math.max(0, Math.min(100, Math.round(r.score * 100)));
+    const tbtn = LANGS.filter(l => l.code !== r.language)
+      .map(l => `<button data-id="${r.id}" data-t="${l.code}">${l.native}</button>`).join("");
+    return `<article class="card ${i === 0 ? "top" : ""}" id="doc-${r.id}">
+      <div class="row">
+        <span class="lang">${L.native}</span><span class="cat">${esc(r.category)}</span>
+        <span class="score"><span class="bar"><i style="width:${pct}%"></i></span>${pct}% match</span>
+      </div>
+      <h3>${esc(r.title)}</h3>
+      <p>${esc(r.text)}</p>
+      <div class="tr"><small>Translate to</small>${tbtn}</div>
+    </article>`;
+  }).join("");
+  window.__results = Object.fromEntries(data.results.map(r => [r.id, r]));
+}
+
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest(".tr button");
+  if (!b) return;
+  const doc = window.__results[b.dataset.id], t = b.dataset.t;
+  const holder = b.closest(".tr");
+  holder.querySelector(".translated")?.remove();
+  const box = document.createElement("div");
+  box.className = "translated"; box.innerHTML = "<small>Translating…</small>";
+  holder.appendChild(box);
+  try {
+    const r = await fetch("/api/translate", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text: `${doc.title}. ${doc.text}`, target: t, source: doc.language })
+    });
+    if (!r.ok) throw new Error((await r.json()).detail || r.statusText);
+    const out = await r.json();
+    box.innerHTML = `<small>${LANGS.find(l => l.code === t).native}</small>${esc(out.translation)}`;
+  } catch (err) {
+    box.innerHTML = `<small>Translation failed</small>${esc(err.message)}. Translation needs an internet connection.`;
+  }
+});
+
+$("#go").onclick = search;
+$("#q").addEventListener("keydown", e => { if (e.key === "Enter") search(); });
+init();
+</script>
+</body>
+</html>

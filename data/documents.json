@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "topic_id": "crop-insurance",
+    "language": "en",
+    "category": "Agriculture",
+    "title": "Crop Insurance Scheme",
+    "text": "Farmers can insure their crops against drought, flood and pests under the Pradhan Mantri Fasal Bima Yojana. Apply through your bank, a Common Service Centre or the official portal before the sowing deadline."
+  },
+  {
+    "id": 2,
+    "topic_id": "crop-insurance",
+    "language": "kn",
+    "category": "Agriculture",
+    "title": "ಬೆಳೆ ವಿಮೆ ಯೋಜನೆ",
+    "text": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆಯಡಿ ರೈತರು ಬರ, ಪ್ರವಾಹ ಮತ್ತು ಕೀಟಗಳಿಂದ ಆಗುವ ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ವಿಮೆ ಪಡೆಯಬಹುದು. ಬಿತ್ತನೆ ಗಡುವಿನ ಮೊದಲು ಬ್ಯಾಂಕ್, ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ ಅಥವಾ ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+  },
+  {
+    "id": 3,
+    "topic_id": "crop-insurance",
+    "language": "hi",
+    "category": "Agriculture",
+    "title": "फसल बीमा योजना",
+    "text": "प्रधानमंत्री फसल बीमा योजना के तहत किसान सूखा, बाढ़ और कीटों से होने वाले नुकसान के लिए अपनी फसल का बीमा करा सकते हैं। बुवाई की अंतिम तिथि से पहले बैंक, कॉमन सर्विस सेंटर या आधिकारिक पोर्टल के माध्यम से आवेदन करें।"
+  },
+  {
+    "id": 4,
+    "topic_id": "crop-insurance",
+    "language": "te",
+    "category": "Agriculture",
+    "title": "పంట బీమా పథకం",
+    "text": "ప్రధాన మంత్రి ఫసల్ బీమా యోజన కింద రైతులు కరువు, వరదలు మరియు చీడపీడల వల్ల కలిగే నష్టానికి తమ పంటలకు బీమా చేయించుకోవచ్చు. విత్తనాల గడువుకు ముందు బ్యాంకు, కామన్ సర్వీస్ సెంటర్ లేదా అధికారిక పోర్టల్ ద్వారా దరఖాస్తు చేసుకోండి."
+  },
+  {
+    "id": 5,
+    "topic_id": "crop-insurance",
+    "language": "ta",
+    "category": "Agriculture",
+    "title": "பயிர் காப்பீட்டுத் திட்டம்",
+    "text": "பிரதம மந்திரி பசல் பீமா யோஜனா திட்டத்தின் கீழ் விவசாயிகள் வறட்சி, வெள்ளம் மற்றும் பூச்சிகளால் ஏற்படும் இழப்புக்கு தங்கள் பயிர்களை காப்பீடு செய்யலாம். விதைப்பு கடைசி தேதிக்கு முன் வங்கி, பொது சேவை மையம் அல்லது அதிகாரப்பூர்வ இணையதளம் மூலம் விண்ணப்பிக்கவும்."
+  },
+  {
+    "id": 6,
+    "topic_id": "soil-health-card",
+    "language": "en",
+    "category": "Agriculture",
+    "title": "Soil Health Card",
+    "text": "The government issues a free soil health card that reports nutrient levels of your farm soil and recommends the right fertilizer quantity. Testing soil every two years helps farmers reduce costs and improve yield."
+  },
+  {
+    "id": 7,
+    "topic_id": "soil-health-card",
+    "language": "kn",
+    "category": "Agriculture",
+    "title": "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್",
+    "text": "ನಿಮ್ಮ ಜಮೀನಿನ ಮಣ್ಣಿನ ಪೋಷಕಾಂಶಗಳ ಮಟ್ಟವನ್ನು ತಿಳಿಸುವ ಮತ್ತು ಸರಿಯಾದ ಗೊಬ್ಬರದ ಪ್ರಮಾಣವನ್ನು ಶಿಫಾರಸು ಮಾಡುವ ಉಚಿತ ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಅನ್ನು ಸರ್ಕಾರ ನೀಡುತ್ತದೆ. ಎರಡು ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮಾಡಿಸುವುದರಿಂದ ರೈತರ ಖರ್ಚು ಕಡಿಮೆಯಾಗಿ ಇಳುವರಿ ಹೆಚ್ಚುತ್ತದೆ."
+  },
+  {
+    "id": 8,
+    "topic_id": "soil-health-card",
+    "language": "hi",
+    "category": "Agriculture",
+    "title": "मृदा स्वास्थ्य कार्ड",
+    "text": "सरकार निःशुल्क मृदा स्वास्थ्य कार्ड जारी करती है, जिसमें खेत की मिट्टी के पोषक तत्वों की जानकारी और उचित उर्वरक की मात्रा की सलाह दी जाती है। हर दो साल में मिट्टी की जांच कराने से किसानों की लागत घटती है और उपज बढ़ती है।"
+  },
+  {
+    "id": 9,
+    "topic_id": "soil-health-card",
+    "language": "te",
+    "category": "Agriculture",
+    "title": "భూసార కార్డు",
+    "text": "మీ పొలంలోని నేలలోని పోషక స్థాయిలను తెలియజేసి, సరైన ఎరువుల పరిమాణాన్ని సూచించే ఉచిత భూసార కార్డును ప్రభుత్వం జారీ చేస్తుంది. రెండు సంవత్సరాలకు ఒకసారి నేల పరీక్ష చేయించడం వల్ల రైతులకు ఖర్చు తగ్గి దిగుబడి పెరుగుతుంది."
+  },
+  {
+    "id": 10,
+    "topic_id": "soil-health-card",
+    "language": "ta",
+    "category": "Agriculture",
+    "title": "மண் வள அட்டை",
+    "text": "உங்கள் வயல் மண்ணின் ஊட்டச்சத்து அளவைத் தெரிவித்து, சரியான உர அளவைப் பரிந்துரைக்கும் இலவச மண் வள அட்டையை அரசு வழங்குகிறது. இரண்டு ஆண்டுகளுக்கு ஒருமுறை மண் பரிசோதனை செய்வதால் விவசாயிகளின் செலவு குறைந்து மகசூல் அதிகரிக்கும்."
+  },
+  {
+    "id": 11,
+    "topic_id": "scholarship",
+    "language": "en",
+    "category": "Education",
+    "title": "Post-Matric Scholarship",
+    "text": "Students from eligible families can receive financial support for college tuition and living costs. Submit your income certificate, marks card and Aadhaar details on the National Scholarship Portal before the last date."
+  },
+  {
+    "id": 12,
+    "topic_id": "scholarship",
+    "language": "kn",
+    "category": "Education",
+    "title": "ಪೋಸ್ಟ್ ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+    "text": "ಅರ್ಹ ಕುಟುಂಬಗಳ ವಿದ್ಯಾರ್ಥಿಗಳು ಕಾಲೇಜು ಶುಲ್ಕ ಮತ್ತು ಜೀವನ ವೆಚ್ಚಕ್ಕೆ ಆರ್ಥಿಕ ನೆರವು ಪಡೆಯಬಹುದು. ಕೊನೆಯ ದಿನಾಂಕದ ಮೊದಲು ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ, ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಆಧಾರ್ ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸಿ."
+  },
+  {
+    "id": 13,
+    "topic_id": "scholarship",
+    "language": "hi",
+    "category": "Education",
+    "title": "पोस्ट-मैट्रिक छात्रवृत्ति",
+    "text": "पात्र परिवारों के विद्यार्थियों को कॉलेज की फीस और रहने के खर्च के लिए आर्थिक सहायता मिल सकती है। अंतिम तिथि से पहले राष्ट्रीय छात्रवृत्ति पोर्टल पर आय प्रमाण पत्र, अंकपत्र और आधार विवरण जमा करें।"
+  },
+  {
+    "id": 14,
+    "topic_id": "scholarship",
+    "language": "te",
+    "category": "Education",
+    "title": "పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్",
+    "text": "అర్హులైన కుటుంబాల విద్యార్థులు కళాశాల ఫీజులు మరియు జీవన వ్యయాల కోసం ఆర్థిక సహాయం పొందవచ్చు. చివరి తేదీకి ముందు జాతీయ స్కాలర్‌షిప్ పోర్టల్‌లో ఆదాయ ధృవీకరణ పత్రం, మార్కుల జాబితా మరియు ఆధార్ వివరాలను సమర్పించండి."
+  },
+  {
+    "id": 15,
+    "topic_id": "scholarship",
+    "language": "ta",
+    "category": "Education",
+    "title": "மெட்ரிக்குலேசனுக்குப் பிந்தைய உதவித்தொகை",
+    "text": "தகுதியான குடும்பங்களின் மாணவர்கள் கல்லூரிக் கட்டணம் மற்றும் வாழ்க்கைச் செலவுக்கு நிதியுதவி பெறலாம். கடைசி தேதிக்கு முன் தேசிய உதவித்தொகை இணையதளத்தில் வருமானச் சான்றிதழ், மதிப்பெண் பட்டியல் மற்றும் ஆதார் விவரங்களைச் சமர்ப்பிக்கவும்."
+  },
+  {
+    "id": 16,
+    "topic_id": "free-courses",
+    "language": "en",
+    "category": "Education",
+    "title": "Free Online Courses",
+    "text": "The SWAYAM platform offers free university-level courses in engineering, science and humanities. Learners can study at their own pace and pay a small fee only if they want a certificate after the exam."
+  },
+  {
+    "id": 17,
+    "topic_id": "free-courses",
+    "language": "kn",
+    "category": "Education",
+    "title": "ಉಚಿತ ಆನ್‌ಲೈನ್ ಕೋರ್ಸ್‌ಗಳು",
+    "text": "ಸ್ವಯಂ ವೇದಿಕೆಯು ಎಂಜಿನಿಯರಿಂಗ್, ವಿಜ್ಞಾನ ಮತ್ತು ಮಾನವಿಕ ವಿಷಯಗಳಲ್ಲಿ ಉಚಿತ ವಿಶ್ವವಿದ್ಯಾಲಯ ಮಟ್ಟದ ಕೋರ್ಸ್‌ಗಳನ್ನು ನೀಡುತ್ತದೆ. ಕಲಿಯುವವರು ತಮ್ಮ ವೇಗದಲ್ಲಿ ಓದಬಹುದು ಮತ್ತು ಪರೀಕ್ಷೆಯ ನಂತರ ಪ್ರಮಾಣಪತ್ರ ಬೇಕಾದರೆ ಮಾತ್ರ ಸಣ್ಣ ಶುಲ್ಕ ಪಾವತಿಸಬೇಕು."
+  },
+  {
+    "id": 18,
+    "topic_id": "free-courses",
+    "language": "hi",
+    "category": "Education",
+    "title": "निःशुल्क ऑनलाइन कोर्स",
+    "text": "स्वयं प्लेटफ़ॉर्म इंजीनियरिंग, विज्ञान और मानविकी में विश्वविद्यालय स्तर के निःशुल्क कोर्स उपलब्ध कराता है। विद्यार्थी अपनी गति से पढ़ सकते हैं और परीक्षा के बाद प्रमाण पत्र चाहिए तो ही मामूली शुल्क देना होता है।"
+  },
+  {
+    "id": 19,
+    "topic_id": "free-courses",
+    "language": "te",
+    "category": "Education",
+    "title": "ఉచిత ఆన్‌లైన్ కోర్సులు",
+    "text": "స్వయం ప్లాట్‌ఫామ్ ఇంజనీరింగ్, సైన్స్ మరియు హ్యుమానిటీస్‌లో విశ్వవిద్యాలయ స్థాయి ఉచిత కోర్సులను అందిస్తుంది. అభ్యాసకులు తమ వేగంతో చదవవచ్చు మరియు పరీక్ష తర్వాత సర్టిఫికెట్ కావాలనుకుంటే మాత్రమే చిన్న రుసుము చెల్లించాలి."
+  },
+  {
+    "id": 20,
+    "topic_id": "free-courses",
+    "language": "ta",
+    "category": "Education",
+    "title": "இலவச இணையவழிப் படிப்புகள்",
+    "text": "ஸ்வயம் தளம் பொறியியல், அறிவியல் மற்றும் மனிதவியல் துறைகளில் பல்கலைக்கழக அளவிலான இலவசப் படிப்புகளை வழங்குகிறது. கற்பவர்கள் தங்கள் வேகத்தில் படிக்கலாம்; தேர்வுக்குப் பின் சான்றிதழ் வேண்டுமெனில் மட்டும் சிறிய கட்டணம் செலுத்த வேண்டும்."
+  },
+  {
+    "id": 21,
+    "topic_id": "ayushman-bharat",
+    "language": "en",
+    "category": "Healthcare",
+    "title": "Ayushman Bharat Health Insurance",
+    "text": "Eligible families get free hospital treatment up to five lakh rupees per year at empanelled government and private hospitals. Carry your Ayushman card or Aadhaar to the hospital help desk to check eligibility."
+  },
+  {
+    "id": 22,
+    "topic_id": "ayushman-bharat",
+    "language": "kn",
+    "category": "Healthcare",
+    "title": "ಆಯುಷ್ಮಾನ್ ಭಾರತ ಆರೋಗ್ಯ ವಿಮೆ",
+    "text": "ಅರ್ಹ ಕುಟುಂಬಗಳು ಪಟ್ಟಿಯಲ್ಲಿರುವ ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ವರ್ಷಕ್ಕೆ ಐದು ಲಕ್ಷ ರೂಪಾಯಿಗಳವರೆಗೆ ಉಚಿತ ಚಿಕಿತ್ಸೆ ಪಡೆಯಬಹುದು. ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಲು ಆಸ್ಪತ್ರೆಯ ಸಹಾಯ ಕೇಂದ್ರಕ್ಕೆ ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ ಅಥವಾ ಆಧಾರ್ ತೆಗೆದುಕೊಂಡು ಹೋಗಿ."
+  },
+  {
+    "id": 23,
+    "topic_id": "ayushman-bharat",
+    "language": "hi",
+    "category": "Healthcare",
+    "title": "आयुष्मान भारत स्वास्थ्य बीमा",
+    "text": "पात्र परिवारों को सूचीबद्ध सरकारी और निजी अस्पतालों में प्रति वर्ष पाँच लाख रुपये तक का मुफ़्त इलाज मिलता है। पात्रता जांचने के लिए आयुष्मान कार्ड या आधार लेकर अस्पताल के हेल्प डेस्क पर जाएँ।"
+  },
+  {
+    "id": 24,
+    "topic_id": "ayushman-bharat",
+    "language": "te",
+    "category": "Healthcare",
+    "title": "ఆయుష్మాన్ భారత్ ఆరోగ్య బీమా",
+    "text": "అర్హులైన కుటుంబాలు జాబితాలోని ప్రభుత్వ మరియు ప్రైవేట్ ఆసుపత్రులలో సంవత్సరానికి ఐదు లక్షల రూపాయల వరకు ఉచిత చికిత్స పొందవచ్చు. అర్హత తెలుసుకోవడానికి ఆయుష్మాన్ కార్డు లేదా ఆధార్‌తో ఆసుపత్రి హెల్ప్ డెస్క్‌కు వెళ్లండి."
+  },
+  {
+    "id": 25,
+    "topic_id": "ayushman-bharat",
+    "language": "ta",
+    "category": "Healthcare",
+    "title": "ஆயுஷ்மான் பாரத் மருத்துவக் காப்பீடு",
+    "text": "தகுதியுள்ள குடும்பங்கள் பட்டியலிடப்பட்ட அரசு மற்றும் தனியார் மருத்துவமனைகளில் ஆண்டுக்கு ஐந்து லட்சம் ரூபாய் வரை இலவச சிகிச்சை பெறலாம். தகுதியைச் சரிபார்க்க ஆயுஷ்மான் அட்டை அல்லது ஆதாருடன் மருத்துவமனை உதவி மையத்தை அணுகவும்."
+  },
+  {
+    "id": 26,
+    "topic_id": "child-vaccination",
+    "language": "en",
+    "category": "Healthcare",
+    "title": "Child Vaccination",
+    "text": "Free vaccines against polio, measles, tuberculosis and hepatitis B are given to infants at government health centres and anganwadis. Keep the immunisation card safe and follow the schedule for every dose."
+  },
+  {
+    "id": 27,
+    "topic_id": "child-vaccination",
+    "language": "kn",
+    "category": "Healthcare",
+    "title": "ಮಕ್ಕಳ ಲಸಿಕೆ",
+    "text": "ಪೋಲಿಯೊ, ದಡಾರ, ಕ್ಷಯ ಮತ್ತು ಹೆಪಟೈಟಿಸ್ ಬಿ ವಿರುದ್ಧದ ಉಚಿತ ಲಸಿಕೆಗಳನ್ನು ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರಗಳು ಮತ್ತು ಅಂಗನವಾಡಿಗಳಲ್ಲಿ ಶಿಶುಗಳಿಗೆ ನೀಡಲಾಗುತ್ತದೆ. ಲಸಿಕೆ ಕಾರ್ಡ್ ಅನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಿ ಮತ್ತು ಪ್ರತಿ ಡೋಸ್‌ಗೆ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಪಾಲಿಸಿ."
+  },
+  {
+    "id": 28,
+    "topic_id": "child-vaccination",
+    "language": "hi",
+    "category": "Healthcare",
+    "title": "बच्चों का टीकाकरण",
+    "text": "पोलियो, खसरा, तपेदिक और हेपेटाइटिस बी के निःशुल्क टीके सरकारी स्वास्थ्य केंद्रों और आंगनवाड़ियों में शिशुओं को लगाए जाते हैं। टीकाकरण कार्ड सुरक्षित रखें और हर खुराक के लिए समय-सारणी का पालन करें।"
+  },
+  {
+    "id": 29,
+    "topic_id": "child-vaccination",
+    "language": "te",
+    "category": "Healthcare",
+    "title": "పిల్లల టీకాలు",
+    "text": "పోలియో, తట్టు, క్షయ మరియు హెపటైటిస్ బి వ్యాధులకు వ్యతిరేకంగా ఉచిత టీకాలను ప్రభుత్వ ఆరోగ్య కేంద్రాలు మరియు అంగన్‌వాడీలలో శిశువులకు ఇస్తారు. టీకా కార్డును భద్రంగా ఉంచుకొని ప్రతి మోతాదుకు షెడ్యూల్‌ను పాటించండి."
+  },
+  {
+    "id": 30,
+    "topic_id": "child-vaccination",
+    "language": "ta",
+    "category": "Healthcare",
+    "title": "குழந்தை தடுப்பூசி",
+    "text": "போலியோ, தட்டம்மை, காசநோய் மற்றும் ஹெபடைடிஸ் பி நோய்களுக்கான இலவசத் தடுப்பூசிகள் அரசு சுகாதார நிலையங்கள் மற்றும் அங்கன்வாடிகளில் குழந்தைகளுக்குப் போடப்படுகின்றன. தடுப்பூசி அட்டையைப் பாதுகாப்பாக வைத்து ஒவ்வொரு தவணைக்கும் அட்டவணையைப் பின்பற்றவும்."
+  },
+  {
+    "id": 31,
+    "topic_id": "pm-kisan",
+    "language": "en",
+    "category": "Government Schemes",
+    "title": "PM-KISAN Income Support",
+    "text": "Small and marginal farmer families receive six thousand rupees a year in three instalments directly in their bank accounts. Register on the PM-KISAN portal with your land records and complete e-KYC."
+  },
+  {
+    "id": 32,
+    "topic_id": "pm-kisan",
+    "language": "kn",
+    "category": "Government Schemes",
+    "title": "ಪಿಎಂ-ಕಿಸಾನ್ ಆದಾಯ ಬೆಂಬಲ",
+    "text": "ಸಣ್ಣ ಮತ್ತು ಅತಿ ಸಣ್ಣ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ಆರು ಸಾವಿರ ರೂಪಾಯಿಗಳನ್ನು ಮೂರು ಕಂತುಗಳಲ್ಲಿ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆ ಮಾಡಲಾಗುತ್ತದೆ. ಭೂ ದಾಖಲೆಗಳೊಂದಿಗೆ ಪಿಎಂ-ಕಿಸಾನ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ ಮತ್ತು ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ."
+  },
+  {
+    "id": 33,
+    "topic_id": "pm-kisan",
+    "language": "hi",
+    "category": "Government Schemes",
+    "title": "पीएम-किसान आय सहायता",
+    "text": "छोटे और सीमांत किसान परिवारों को प्रति वर्ष छह हज़ार रुपये तीन किस्तों में सीधे बैंक खाते में दिए जाते हैं। भूमि रिकॉर्ड के साथ पीएम-किसान पोर्टल पर पंजीकरण करें और ई-केवाईसी पूरा करें।"
+  },
+  {
+    "id": 34,
+    "topic_id": "pm-kisan",
+    "language": "te",
+    "category": "Government Schemes",
+    "title": "పీఎం-కిసాన్ ఆదాయ మద్దతు",
+    "text": "చిన్న మరియు సన్నకారు రైతు కుటుంబాలకు సంవత్సరానికి ఆరు వేల రూపాయలు మూడు విడతలుగా నేరుగా బ్యాంకు ఖాతాలో జమ చేస్తారు. భూమి రికార్డులతో పీఎం-కిసాన్ పోర్టల్‌లో నమోదు చేసుకొని ఈ-కేవైసీ పూర్తి చేయండి."
+  },
+  {
+    "id": 35,
+    "topic_id": "pm-kisan",
+    "language": "ta",
+    "category": "Government Schemes",
+    "title": "பிஎம்-கிசான் வருமான ஆதரவு",
+    "text": "சிறு மற்றும் குறு விவசாயக் குடும்பங்களுக்கு ஆண்டுக்கு ஆறாயிரம் ரூபாய் மூன்று தவணைகளில் நேரடியாக வங்கிக் கணக்கில் செலுத்தப்படுகிறது. நில ஆவணங்களுடன் பிஎம்-கிசான் இணையதளத்தில் பதிவு செய்து இ-கேவைசி முடிக்கவும்."
+  },
+  {
+    "id": 36,
+    "topic_id": "jan-dhan",
+    "language": "en",
+    "category": "Government Schemes",
+    "title": "Jan Dhan Bank Account",
+    "text": "Any adult can open a zero-balance savings account with a RuPay debit card and accident insurance cover. Visit a nearby bank branch with Aadhaar and a photograph to open the account."
+  },
+  {
+    "id": 37,
+    "topic_id": "jan-dhan",
+    "language": "kn",
+    "category": "Government Schemes",
+    "title": "ಜನ್ ಧನ್ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+    "text": "ಯಾವುದೇ ವಯಸ್ಕರು ರುಪೇ ಡೆಬಿಟ್ ಕಾರ್ಡ್ ಮತ್ತು ಅಪಘಾತ ವಿಮೆ ಸಹಿತ ಶೂನ್ಯ ಬ್ಯಾಲೆನ್ಸ್ ಉಳಿತಾಯ ಖಾತೆ ತೆರೆಯಬಹುದು. ಖಾತೆ ತೆರೆಯಲು ಆಧಾರ್ ಮತ್ತು ಛಾಯಾಚಿತ್ರದೊಂದಿಗೆ ಹತ್ತಿರದ ಬ್ಯಾಂಕ್ ಶಾಖೆಗೆ ಭೇಟಿ ನೀಡಿ."
+  },
+  {
+    "id": 38,
+    "topic_id": "jan-dhan",
+    "language": "hi",
+    "category": "Government Schemes",
+    "title": "जन धन बैंक खाता",
+    "text": "कोई भी वयस्क रुपे डेबिट कार्ड और दुर्घटना बीमा कवर के साथ शून्य शेष राशि वाला बचत खाता खोल सकता है। खाता खोलने के लिए आधार और फोटो के साथ नज़दीकी बैंक शाखा में जाएँ।"
+  },
+  {
+    "id": 39,
+    "topic_id": "jan-dhan",
+    "language": "te",
+    "category": "Government Schemes",
+    "title": "జన్ ధన్ బ్యాంకు ఖాతా",
+    "text": "ఏ వయోజనుడైనా రూపే డెబిట్ కార్డు మరియు ప్రమాద బీమా సౌకర్యంతో జీరో బ్యాలెన్స్ పొదుపు ఖాతా తెరవవచ్చు. ఖాతా తెరవడానికి ఆధార్ మరియు ఫోటోతో సమీపంలోని బ్యాంకు శాఖను సందర్శించండి."
+  },
+  {
+    "id": 40,
+    "topic_id": "jan-dhan",
+    "language": "ta",
+    "category": "Government Schemes",
+    "title": "ஜன் தன் வங்கிக் கணக்கு",
+    "text": "எந்த வயது வந்தவரும் ரூபே டெபிட் கார்டு மற்றும் விபத்துக் காப்பீட்டுடன் பூஜ்ஜிய இருப்புச் சேமிப்புக் கணக்கைத் தொடங்கலாம். கணக்கு தொடங்க ஆதார் மற்றும் புகைப்படத்துடன் அருகிலுள்ள வங்கிக் கிளையை அணுகவும்."
+  }
+]
